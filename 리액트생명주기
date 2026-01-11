@@ -1,0 +1,4 @@
+Mounting: 컴포넌트가 처음 렌더링됨
+Updating: 리렌더링(props, state 변경 등)
+UnMounting: 컴포넌트가 DOM에서 제거
+

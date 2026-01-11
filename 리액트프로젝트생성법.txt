@@ -1,0 +1,5 @@
+npm create vite@latest
+
+로 생성한다.
+
+이걸로 TS를 같이 쓰게 설정할 수도, JS만 쓰게 설정할 수도 있다.

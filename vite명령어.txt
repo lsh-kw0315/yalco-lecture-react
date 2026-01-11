@@ -1,0 +1,3 @@
+Vite에서 build를 하면 dist 아래에 html, css, js가 배포 가능한 형태로 jsx가 변환된다.
+
+Vite에서 preview를 하면 dist 아래 배포용으로 되어있는 걸 실행 가능.
